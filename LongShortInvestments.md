@@ -1,2 +1,2 @@
 # Long Short Investments
-This kind of investments doesn't compute in investments totals in Total Report due to there is a daily adjustment is associated account
+Investments that you can set long or short positions. In Xulpymoney if the number of actions is negative you are in a short position. If they are positive you are in a long position
