@@ -1,5 +1,7 @@
 # Index
 
 ## 1. Investments
-### Long Short investments
+1.  [Long Short investments](LongShortInvestments)
+    1.  Other
+
 
