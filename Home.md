@@ -3,6 +3,6 @@
 
 # User interface menu
 *  Reports
-    *  [Total report](Total Report)
+    *  [Total Report](Total-Report)
 
 
