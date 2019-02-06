@@ -1,8 +1,7 @@
-# Xulpymoney Wiki
-## Xulpymoney concepts
+# Xulpymoney concepts
 * [Long Short investments](LongShortInvestments)
 
-## Xulpymoney menu
+# Xulpymoney menu
 *  Reports
     *  [Total report](TotalReport)
 
