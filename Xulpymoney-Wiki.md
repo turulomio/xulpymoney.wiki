@@ -1,7 +1,7 @@
-# Xulpymoney concepts
+# Concepts
 * [Long Short investments](LongShortInvestments)
 
-# Xulpymoney menu
+# User interface menu
 *  Reports
     *  [Total report](TotalReport)
 
