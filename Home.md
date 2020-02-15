@@ -5,4 +5,6 @@
 *  Reports
     *  [Total Report](Total-Report)
 
+# External links
+* [USA indexes PER](https://www.wsj.com/market-data/stocks/peyields)
 
