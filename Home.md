@@ -6,6 +6,7 @@
     *  [Total Report](Total-Report)
 
 # External links
+* [IBEX PER](https://invesgrama.com/ibex-35/ratios-empresas-ibex/per-ibex/)
 * [USA indexes PER](https://www.wsj.com/market-data/stocks/peyields)
 * [CNN Fear and Greed](https://money.cnn.com/data/fear-and-greed/)
 
