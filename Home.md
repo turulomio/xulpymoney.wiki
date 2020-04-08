@@ -1,5 +1,6 @@
 # Concepts
 * [Long Short investments](LongShortInvestments)
+* [Products update](ProductsUpdate)
 
 # User interface menu
 *  Reports
