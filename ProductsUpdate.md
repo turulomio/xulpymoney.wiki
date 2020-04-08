@@ -13,7 +13,7 @@ Xulpymoney makes web scraping to obtain quotes. You have several options althoug
 ## Historical quotes
 To update historical quotes  you have several options
 
-* (Recomended) Go to your product  Investing.com  historical information and download to csv. Then you can import to Xulpymoney
+* (Recomended) Go to your product  Investing.com  historical information and download to csv. Then you can import to Xulpymoney, selecting your product report >> Historical quotes >> Daily quotes. Then you have to right click on that table and select import options
 * Add them manually
 
 If you have problems to update some product quotes please report an issue in Github ;).
